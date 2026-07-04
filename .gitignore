@@ -1,0 +1,9 @@
+# IDE
+.idea/
+*.iml
+
+# Archives
+*.zip
+
+# Local notes with credentials — do not commit
+GITHUB*.txt
